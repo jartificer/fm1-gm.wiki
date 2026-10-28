@@ -1,4 +1,4 @@
-A guided tour of the FM1-GM firmware, written to teach rather than to change anything. Start with the overview below, then work through the lessons in order.
+A guided tour of the FM1-GM firmware. Start with the overview below, then work through the lessons in order.
 
 **Lessons**
 
