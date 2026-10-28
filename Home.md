@@ -15,7 +15,7 @@ A guided tour of the FM1-GM firmware. Start with the overview below, then work t
 
 ---
 
-An architectural tour of `jartificer/fm1-gm` at commit `fcc7655` (REV 152), written to teach, not to change anything.
+An architectural tour of `jartificer/fm1-gm` at commit `fcc7655` (REV 152).
 
 ## 1. What it is
 
